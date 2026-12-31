@@ -600,14 +600,14 @@
   "cache_files": {
     "savant_batter_2026": {
       "path": "state/savant_batter_2026.csv",
-      "fetched_utc": "2026-12-30T17:51:35.535720+00:00"
+      "fetched_utc": "2026-12-31T11:43:38.774206+00:00"
     },
     "savant_pitcher_2026": {
       "path": "state/savant_pitcher_2026.csv",
-      "fetched_utc": "2026-12-30T17:51:35.732220+00:00"
+      "fetched_utc": "2026-12-31T11:43:38.858106+00:00"
     }
   },
-  "last_daily_local_date": "2026-12-30",
+  "last_daily_local_date": "2026-12-31",
   "seen_rss": {
     "f496e9c92fb6323b6b2d5052415af06a0ae4d9d6": "2026-11-26T13:26:16+00:00",
     "a9f34cdc9b5614873da89511061abf56cce78b70": "2026-11-29T14:07:14+00:00",
