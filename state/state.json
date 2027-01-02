@@ -608,14 +608,14 @@
     },
     "savant_batter_2027": {
       "path": "state/savant_batter_2027.csv",
-      "fetched_utc": "2027-01-01T16:11:59.477630+00:00"
+      "fetched_utc": "2027-01-02T16:42:21.336908+00:00"
     },
     "savant_pitcher_2027": {
       "path": "state/savant_pitcher_2027.csv",
-      "fetched_utc": "2027-01-01T16:11:59.655957+00:00"
+      "fetched_utc": "2027-01-02T16:42:21.500839+00:00"
     }
   },
-  "last_daily_local_date": "2027-01-01",
+  "last_daily_local_date": "2027-01-02",
   "seen_rss": {
     "a9f34cdc9b5614873da89511061abf56cce78b70": "2026-11-29T14:07:14+00:00",
     "1f9dac0213a05b99c8c2aeccaf54af2c5c4868e9": "2026-11-29T00:46:21+00:00",
